@@ -1,5 +1,3 @@
-# Custom functions
-
 * [MPBrackets](#mpbrackets)
 * [MPFunction](#mpfunction)
 * [Example - Complex number](#example---complex-number)
