@@ -1,5 +1,3 @@
-# Getting started
-
 * [Installation](#installation)
 * [First program](#first-program)
 * [Choosing data types](#choosing-data-types)
