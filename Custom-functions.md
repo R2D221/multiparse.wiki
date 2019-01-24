@@ -45,7 +45,7 @@ public abstract bool BracketsMatch(MPBracketInfo left, string right);
 ```
 
 **MatchOpen()** is a method that will return the length of the opening bracket if the start of _expression_ matches. For example, if a round opening bracket is found at the start of _expression_, then the method will return 1, else it will return -1. **MatchSeparator()** and **MatchClose()** will analogously check for a valid separator and closing bracket.
-The method **MatchSeparator()** is called when a set of brackets is believed to be found. The structure _MPBracketInfo_ contains the opening bracket and a list of all delimiters to check whether or not this set of brackets is valid. This is to check for errors with nested brackets (eg. for "1+(2**[3+1)**1](3+1)__1)").
+The method **MatchSeparator()** is called when a set of brackets is believed to be found. The structure _MPBracketInfo_ contains the opening bracket and a list of all delimiters to check whether or not this set of brackets is valid. This is to check for errors with nested brackets (eg. for "1+(2*\[3+1)*1](3+1)__1)").
 
 The method **Execute()** is called at runtime and is by default doing nothing (like for normal round brackets), but it will still create an action on the action queue. If you would want to avoid this behavior you could also override the following method of MPBrackets:
 
