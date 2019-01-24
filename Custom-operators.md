@@ -108,7 +108,7 @@ namespace MultiParse.Default
 }
 ```
 
-The constructor assigns the right [precedence and associativity](http://msdn.microsoft.com/en-us/library/aa691323(v=vs.71).aspx) to the operator via the base constructor. The static variable PrecedenceUnary contains the standard precedence level for unary operations. It is specified to be right-associative, meaning that {"++8 = +(+8), as ((+)+)8"} would not make sense. Note that C# also recognizes {"++"} as an operator, so for C# this expression is invalid.
+The constructor assigns the right [precedence and associativity](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/expressions#operator-precedence-and-associativity) to the operator via the base constructor. The static variable PrecedenceUnary contains the standard precedence level for unary operations. It is specified to be right-associative, meaning that {"++8 = +(+8), as ((+)+)8"} would not make sense. Note that C# also recognizes {"++"} as an operator, so for C# this expression is invalid.
 
 To match the expression, the operator first determines whether or not the operator is unary. If it isn't, then it is probably the addition operator, which is binary.
 
