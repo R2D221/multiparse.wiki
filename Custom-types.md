@@ -99,7 +99,7 @@ The default implementation of the Variable data type is untyped. This means that
 
 An example is given here for parsing complex numbers. It would be nice to calculate expressions using the imaginary number i. for example "1+2*i" should give a complex number object that has real part 1 and imaginary part 2. Breaking the expression down, we can describe it as
 ```c#
-"1+2**i" = (double) + (double) ** (Complex)
+"1+2*i" = (double) + (double) * (Complex)
 ```
 
 In other words, our complex data type only needs to be able to read the character i, provided there are operators that can work with complex numbers.
