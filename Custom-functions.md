@@ -76,7 +76,7 @@ Functions are relatively easy to implement compared to data types and operators.
 public abstract void Execute(Stack<object> output, int arguments);
 ```
 
-The function name is given with the constructor, and can be part of a regular expression. E.g. specifying {"[Aa](Aa)bs"} will match both Abs(...) and abs(...).
+The function name is given with the constructor, and can be part of a regular expression. E.g. specifying {"[Aa]bs"} will match both Abs(...) and abs(...).
 The parameter _arguments_ contains the number of arguments that should be popped off the stack. If the function returns a value, that value should finally be pushed back on the output stack.
 If the method does not pop the right amount of arguments off the stack, the user risks having a "Stack empty" exception or ending up with more than one objects on the stack after evaluation (Cannot resolve determined result - exception).
 
@@ -94,7 +94,7 @@ namespace MultiParse.Default
         /// Constructor
         /// </summary>
         public MPLog()
-            : base("[lL](lL)og", false)
+            : base("[lL]og", false)
         {
         }
 
