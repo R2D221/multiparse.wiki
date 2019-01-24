@@ -1,5 +1,3 @@
-# Custom operators
-
 * [MPOperator](#mpoperator)
 * [Example - Complex number](#example---complex-number)
 	* [Complex addition](#complex-addition)
