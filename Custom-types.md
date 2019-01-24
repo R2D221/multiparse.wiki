@@ -1,5 +1,3 @@
-# Custom types
-
 * [MPDataType](#mpdatatype)
 * [Variables](#variables)
 * [Example - Complex number](#example---complex-number)
