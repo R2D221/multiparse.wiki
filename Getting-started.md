@@ -20,10 +20,10 @@ namespace Tutorials
 {
     class Program
     {
-        static void Main(string[]() args)
+        static void Main(string[] args)
         {
             Expression e = new Expression();
-            e.ParseExpression = "5**3+2**6-cos(3+8/3)**max(2,4)"; // returns 25.8653512581471
+            e.ParseExpression = "5*3+2*6-cos(3+8/3)*max(2,4)"; // returns 25.8653512581471
             Console.WriteLine(e.Evaluate());
             e.ParseExpression = "\"Hello \"+\"World\""; // returns Hello World
             Console.WriteLine(e.Evaluate());
@@ -54,7 +54,7 @@ namespace Tutorials
 {
     class Program
     {
-        static void Main(string[]() args)
+        static void Main(string[] args)
         {
             Expression e = new Expression(MPDefault.DataTypes.Double, MPDefault.Operators.All, MPDefault.Functions.None);
             object result = e.Evaluate("3+6/8");
@@ -128,7 +128,7 @@ Variables can be assigned to if the operator _MPAssignment_ is included in the o
 Expression e = new Expression(MPDefault.DataTypes.Double | MPDefault.DataTypes.Variable, MPDefault.Operators.All, MPDefault.Functions.None);
 
 // Find variable datatypes
-MPDataType[]() vars = e.FindDataType(typeof(MPVariable));
+MPDataType[] vars = e.FindDataType(typeof(MPVariable));
 foreach (MPDataType var in vars)
     (var as MPVariable).AutoGenerate = false;
 
@@ -143,12 +143,12 @@ The code will throw an exception if the variable does not exist. The variable ca
 Expression e = new Expression(MPDefault.DataTypes.Double | MPDefault.DataTypes.Variable, MPDefault.Operators.All, MPDefault.Functions.None);
 
 // Find variable datatypes
-MPDataType[]() vars = e.FindDataType(typeof(MPVariable));
+MPDataType[] vars = e.FindDataType(typeof(MPVariable));
 foreach (MPDataType var in vars)
     (var as MPVariable).AutoGenerate = false;
 
 // Add the variable "c" with a value of the double 0.0
-(vars[0](0) as MPVariable).Variables.Add("c", new MPVariableInstance(0.0));
+(vars[0] as MPVariable).Variables.Add("c", new MPVariableInstance(0.0));
 
 // Try to evaluate
 e.Evaluate("c=3+6/8");
